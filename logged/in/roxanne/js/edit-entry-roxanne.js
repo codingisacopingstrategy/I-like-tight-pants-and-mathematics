@@ -362,6 +362,18 @@ class Entry {
             });
     }
 
+    screenshotNow() {
+        const btn = document.getElementById("screenshot-entry");
+        const entryId = this.id();
+        if (!entryId) return;
+        if (btn) btn.disabled = true;
+        return apiWrite(`/api/entry/${entryId}/screenshot/`, { method: "POST" })
+            .catch((err) => console.error(err))
+            .then(() => {
+                if (btn) btn.disabled = false;
+            });
+    }
+
     id() {
         const e = document.querySelector('[property="mt:entry_id"]');
         return e ? parseInt(e.getAttribute("content")) : false;

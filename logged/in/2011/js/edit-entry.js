@@ -216,6 +216,27 @@ Entry.prototype.publishNow = function() {
     }).fail(failed);
 };
 
+Entry.prototype.screenshotNow = function() {
+    var btn = $("#screenshot-entry");
+    var label = btn.text();
+
+    btn.prop("disabled", true).text("Taking Screenshot…");
+
+    jQuery.ajax({
+        url: "/api/entry/" + this.id() + "/screenshot/",
+        type: "POST",
+        dataType: "json",
+        success: function() {
+            btn.prop("disabled", false).text(label);
+        },
+        error: function(xhr, status, error) {
+            console.log(xhr, status, error);
+            btn.prop("disabled", false).text(label);
+            alert("Taking the screenshot failed");
+        },
+    });
+};
+
 Comment.prototype.update = function(created) {
     if (this.id()) {
         console.log("it is an existing Comment object");

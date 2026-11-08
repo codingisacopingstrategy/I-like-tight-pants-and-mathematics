@@ -192,6 +192,13 @@ if (publishBtn) {
     });
 }
 
+const screenshotBtn = document.getElementById("screenshot-entry");
+if (screenshotBtn) {
+    screenshotBtn.addEventListener("click", function () {
+        entry.screenshotNow();
+    });
+}
+
 bindSquireToolbar({
     toolbar: document.getElementById("squire-toolbar"),
     htmlSource: document.getElementById("squire-html-source"),

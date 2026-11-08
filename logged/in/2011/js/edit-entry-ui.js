@@ -59,4 +59,8 @@ $(function() {
         entry.publishNow();
     });
 
+    $("#screenshot-entry").on("click", function(e) {
+        entry.screenshotNow();
+    });
+
 });
