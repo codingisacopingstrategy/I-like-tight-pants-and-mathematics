@@ -485,6 +485,7 @@ main article {
 }
 main article section.entry,
 main article .comment-editor {
+  caret-color: #fff;
   padding-left: 1cm;
 }
 main article section.entry figure,
@@ -628,6 +629,7 @@ main.baseline article {
 }
 main.baseline article section.entry,
 main.baseline article .comment-editor {
+  caret-color: #fff;
   padding-left: 1cm;
 }
 main.baseline article section.entry figure,
@@ -774,6 +776,7 @@ main.bnf article {
 }
 main.bnf article section.entry,
 main.bnf article .comment-editor {
+  caret-color: #fff;
   padding-left: 1cm;
 }
 main.bnf article section.entry figure,
@@ -917,6 +920,7 @@ main.glit article {
 }
 main.glit article section.entry,
 main.glit article .comment-editor {
+  caret-color: #fff;
   padding-left: 1cm;
 }
 main.glit article section.entry figure,
@@ -1063,6 +1067,7 @@ main.habitus article {
 }
 main.habitus article section.entry,
 main.habitus article .comment-editor {
+  caret-color: #fff;
   padding-left: 0;
 }
 main.habitus article section.entry figure,
@@ -1204,6 +1209,7 @@ main.jenseits article {
 }
 main.jenseits article section.entry,
 main.jenseits article .comment-editor {
+  caret-color: #ccc;
   padding-left: 1cm;
 }
 main.jenseits article section.entry figure,
@@ -1347,6 +1353,7 @@ main.tellyou article {
 }
 main.tellyou article section.entry,
 main.tellyou article .comment-editor {
+  caret-color: #000;
   padding-left: 1cm;
 }
 main.tellyou article section.entry figure,
